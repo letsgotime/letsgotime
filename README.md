@@ -44,6 +44,8 @@ We do custom software development, AI voice agents, workflow automation and busi
 
 #### Open source
 
+- [RAIL Redline: an open source AI writing editor that removes AI tells and shows its work](https://github.com/letsgotime/rail-redline)
+- [Vale rules that catch AI writing tells, filler and brags](https://github.com/letsgotime/vale-ai-writing-rules)
 - [Remove em dashes: a command line tool that finds and fixes em dashes and en dashes](https://github.com/letsgotime/remove-em-dashes)
 
 <h3><img src="assets/head-how.png" alt="How we work" width="100%"></h3>

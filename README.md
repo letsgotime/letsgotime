@@ -42,6 +42,10 @@ We do custom software development, AI voice agents, workflow automation and busi
 - [Copy editing and contract redline tool](https://github.com/letsgotime/rail-redline-showcase)
 - [Custom software development company: what we build, in one 23 page document](https://github.com/letsgotime/custom-software-development-company)
 
+#### Open source
+
+- [Remove em dashes: a command line tool that finds and fixes em dashes and en dashes](https://github.com/letsgotime/remove-em-dashes)
+
 <h3><img src="assets/head-how.png" alt="How we work" width="100%"></h3>
 
 <p align="center"><img src="assets/how-we-work.png" alt="Digest, Develop, Deliver" width="100%"></p>

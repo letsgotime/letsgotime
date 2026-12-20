@@ -40,7 +40,7 @@ We do custom software development, AI voice agents, workflow automation and busi
 - [Custom web app and print on demand store](https://github.com/letsgotime/risn-world-showcase)
 - [Website for a garage builder](https://github.com/letsgotime/cross-keys-showcase)
 - [Copy editing and contract redline tool](https://github.com/letsgotime/rail-redline-showcase)
-- [Everything Paddock20 builds, in one 23 page document](https://github.com/letsgotime/paddock20-what-we-build)
+- [Custom software development company: what we build, in one 23 page document](https://github.com/letsgotime/custom-software-development-company)
 
 <h3><img src="assets/head-how.png" alt="How we work" width="100%"></h3>
 

@@ -2,26 +2,54 @@
 
 Paddock20 builds AI development and business operations software for owner-led businesses. Each project starts with one job that keeps getting stuck, and the work runs through three steps: a brief, work you review as it goes, and a planned handover. Paddock20 is based in Nashville, Tennessee.
 
+We do custom software development, AI voice agents, workflow automation and business operations software.
+
 <h3><img src="assets/head-work.png" alt="Work" width="100%"></h3>
 
 <table>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/ai-voice-agent-showcase"><img src="assets/cards/ai-voice-agent-showcase.png" alt="Paddock20 AI Voice Agent" width="100%"></a><br><b><a href="https://github.com/letsgotime/ai-voice-agent-showcase">Paddock20 AI Voice Agent</a></b><br>An AI receptionist that answers the phone, books a time and logs the call.<ul><li>Offers a time on the spot</li><li>Routes live transfers</li><li>Logs the call</li></ul></td>
 <td width="50%" valign="top"><a href="https://github.com/letsgotime/eternal-showcase"><img src="assets/cards/eternal-showcase.png" alt="Eternal Motorworks" width="100%"></a><br><b><a href="https://github.com/letsgotime/eternal-showcase">Eternal Motorworks</a></b><br>Showroom, owner portal and shop floor on one set of records.<ul><li>Product Configurator</li><li>Electronic Signature</li><li>Client Portal</li></ul></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/dealer-operations-showcase"><img src="assets/cards/dealer-operations-showcase.png" alt="Paddock20 Dealer Operations" width="100%"></a><br><b><a href="https://github.com/letsgotime/dealer-operations-showcase">Paddock20 Dealer Operations</a></b><br>One record per car, from purchase to delivery.<ul><li>Vehicle Lifecycle</li><li>VIN Scanner and Decoder</li><li>Key Control</li></ul></td>
 <td width="50%" valign="top"><a href="https://github.com/letsgotime/music-city-weekend-showcase"><img src="assets/cards/music-city-weekend-showcase.png" alt="Music City Weekend Co." width="100%"></a><br><b><a href="https://github.com/letsgotime/music-city-weekend-showcase">Music City Weekend Co.</a></b><br>Text orders turned into routed, photographed jobs.<ul><li>Order Intake From Text</li><li>Live Route</li><li>Owner Desk</li></ul></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/giggin-paid-showcase"><img src="assets/cards/giggin-paid-showcase.png" alt="Giggin&#x27; Paid" width="100%"></a><br><b><a href="https://github.com/letsgotime/giggin-paid-showcase">Giggin&#x27; Paid</a></b><br>Gig pay, miles and goals in one place.<ul><li>Screenshot your trips</li><li>See what you kept</li><li>Know what is left</li></ul></td>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/empower-showcase"><img src="assets/cards/empower-showcase.png" alt="Empower Photographs" width="100%"></a><br><b><a href="https://github.com/letsgotime/empower-showcase">Empower Photographs</a></b><br>Booking, weather planning and a client portal for a photo studio.<ul><li>Online booking</li><li>Weather Center</li><li>Client portal</li></ul></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/letsgotime/risn-world-showcase"><img src="assets/cards/risn-world-showcase.png" alt="RISN World" width="100%"></a><br><b><a href="https://github.com/letsgotime/risn-world-showcase">RISN World</a></b><br>An artist&#x27;s site, shop and print pipeline built as one piece.<ul><li>Sell Digital Products</li><li>Board Builder</li><li>One Source Art</li></ul></td>
 <td width="50%" valign="top"><a href="https://github.com/letsgotime/cross-keys-showcase"><img src="assets/cards/cross-keys-showcase.png" alt="Cross Keys Garage Builders" width="100%"></a><br><b><a href="https://github.com/letsgotime/cross-keys-showcase">Cross Keys Garage Builders</a></b><br>A builder&#x27;s website, plan pages and one inquiry form.<ul><li>Plan Pages</li><li>Printable Plan Sets</li><li>One Inquiry Form</li></ul></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/letsgotime/dealer-operations-showcase"><img src="assets/cards/dealer-operations-showcase.png" alt="Paddock20 Dealer Operations" width="100%"></a><br><b><a href="https://github.com/letsgotime/dealer-operations-showcase">Paddock20 Dealer Operations</a></b><br>One record per car, from purchase to delivery.<ul><li>Vehicle Lifecycle</li><li>VIN Scanner and Decoder</li><li>Key Control</li></ul></td>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/rail-redline-showcase"><img src="assets/cards/rail-redline-showcase.png" alt="RAIL Redline" width="100%"></a><br><b><a href="https://github.com/letsgotime/rail-redline-showcase">RAIL Redline</a></b><br>Paste a draft and get it back rewritten, with a receipt.<ul><li>Copy Rewrite</li><li>Legal Draft</li><li>Contract Redline</li></ul></td>
 <td width="50%"></td>
 </tr>
 </table>
 
+#### Services buyers ask for
+
+- [AI receptionist and AI voice agent](https://github.com/letsgotime/ai-voice-agent-showcase)
+- [Client portal and custom software development](https://github.com/letsgotime/eternal-showcase)
+- [Dealer operations software](https://github.com/letsgotime/dealer-operations-showcase)
+- [Workflow automation and order management software](https://github.com/letsgotime/music-city-weekend-showcase)
+- [Gig driver earnings tracker app](https://github.com/letsgotime/giggin-paid-showcase)
+- [Online booking system for a photography business](https://github.com/letsgotime/empower-showcase)
+- [Custom web app and print on demand store](https://github.com/letsgotime/risn-world-showcase)
+- [Website for a garage builder](https://github.com/letsgotime/cross-keys-showcase)
+- [Copy editing and contract redline tool](https://github.com/letsgotime/rail-redline-showcase)
+
 <h3><img src="assets/head-how.png" alt="How we work" width="100%"></h3>
 
 <p align="center"><img src="assets/how-we-work.png" alt="Digest, Develop, Deliver" width="100%"></p>
+
+<h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
+
+**Built with:** `Next.js` · `React` · `TypeScript` · `Postgres` · `Voice AI` · `Payments` · `Email and text notifications` · `Progressive web app`
+
+<p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Postgres, Voice AI, Payments, Email and text notifications, Progressive web app" width="100%"></p>
 
 <h3><img src="assets/head-contact.png" alt="Contact" width="100%"></h3>
 

@@ -25,7 +25,7 @@ We do website development, workflow automation, custom software development, bus
 </tr>
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/letsgotime/rail-redline-showcase"><img src="assets/cards/rail-redline-showcase.png" alt="RAIL Redline" width="100%"></a><br><b><a href="https://github.com/letsgotime/rail-redline-showcase">RAIL Redline</a></b><br>Paste a draft and get it back rewritten, with a receipt.<ul><li>Copy Rewrite</li><li>Legal Draft</li><li>Contract Redline</li></ul></td>
-<td width="50%"></td>
+<td width="50%" valign="top"><a href="https://github.com/letsgotime/custom-software-development-company"><img src="assets/cards/custom-software-development-company.png" alt="What we build, and how we build it" width="100%"></a><br><b><a href="https://github.com/letsgotime/custom-software-development-company">What We Build</a></b><br>The projects in one 23 page document.<ul><li>What each app does</li><li>How it is built</li><li>How a project runs</li></ul></td>
 </tr>
 </table>
 

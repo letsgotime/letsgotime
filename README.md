@@ -1,8 +1,8 @@
-<p align="center"><img src="assets/banner.png" alt="Paddock20. Digest. Develop. Deliver." width="100%"></p>
+<p align="center"><img src="assets/banner.png" alt="Paddock20. Website development and software automation." width="100%"></p>
 
-Paddock20 builds AI development and business operations software for owner-led businesses. Each project starts with one job that keeps getting stuck, and the work runs through three steps: a brief, work you review as it goes, and a planned handover. Paddock20 is based in Nashville, Tennessee.
+Paddock20 designs and builds websites with a back office you run, plus the automation and software behind them, for owner-led businesses. Each project starts with one job that keeps getting stuck, and the work runs through three steps: a brief, work you review as it goes, and a planned handover. Paddock20 is based in Nashville, Tennessee.
 
-We do custom software development, AI voice agents, workflow automation and business operations software.
+We do website development, workflow automation, custom software development, business operations software and AI voice agents.
 
 <h3><img src="assets/head-work.png" alt="Work" width="100%"></h3>
 
@@ -50,6 +50,13 @@ We do custom software development, AI voice agents, workflow automation and busi
 
 <h3><img src="assets/head-how.png" alt="How we work" width="100%"></h3>
 
+<table>
+<tr>
+<td width="50%"><a href="https://paddock20.com/two-boxes"><img src="assets/motion/two-box-method.webp" alt="The 2Box Method: cut one big box in half, push the halves apart and work the gap" width="100%"></a></td>
+<td width="50%"><a href="https://paddock20.com/how-we-work"><img src="assets/motion/digest-develop-deliver.webp" alt="Input and output, joined by Digest, Develop, Deliver" width="100%"></a></td>
+</tr>
+</table>
+
 <p align="center"><img src="assets/how-we-work.png" alt="Digest, Develop, Deliver" width="100%"></p>
 
 <h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
@@ -62,6 +69,6 @@ We do custom software development, AI voice agents, workflow automation and busi
 
 Email [hello@paddock20.com](mailto:hello@paddock20.com), or book a Fit Call at [paddock20.com/discovery](https://paddock20.com/discovery). The Fit Call is $249.
 
----
+<p align="center"><a href="https://paddock20.com"><img src="assets/closing.png" alt="Paddock20" width="100%"></a></p>
 
 <p align="center"><sub>Screens show sample data. Built by <a href="https://paddock20.com">Paddock20</a>.</sub></p>
